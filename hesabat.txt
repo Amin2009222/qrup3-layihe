@@ -1,0 +1,15 @@
+﻿# Tələbə nəticələrinin təhlili: Qrup 3
+## Sual və verilənlər
+İki qrupun nəticələri necədir və imtahan balını quiz, davamiyyət və layihə balından proqnozlaşdırmaq olarmı? Faylda 61 sətir var idi. Təmizləmədən sonra 57 tələbə qaldı (Qrup 101: 30, Qrup 102: 27).
+## Təmizləmə
+Qrup adının 5 müxtəlif yazılışı 2 qrupa endirildi. 4 sətir silindi: Fidan (təkrar sətir); Kamran (imtahan balı boşdur); Tural 2 (quiz -3, düzgün aralıq 0–20); Cavid (davamiyyət 40, düzgün aralıq 0–10). Səhv dəyərləri təxmin etmədik, çünki düzgün dəyər məlum deyil; bunun əvəzində həmin tələbələrin digər balları da itdi. Boş imtahan doldurulmadı, çünki imtahan yekun balın yarısıdır.
+## Əsas nəticələr
+Keçən: 46, kəsilən: 11. Hərf paylanması: A 3, B 11, C 10, D 11, E 11, F 11. Orta yekun bal Qrup 101-də 66.6, Qrup 102-də 64.7. Fərq 1.9 baldır, qrup daxilində standart kənarlaşma isə 14 və 16 baldır, yəni qruplar arasındakı fərq kiçikdir (statistik test aparılmayıb). Ən yüksək bal: 90 və 94; birinci yer Rəşad (Qrup 102, 94 bal).
+## İmtahanla əlaqə
+İmtahanın korrelyasiyası: quiz ilə r = 0.74 (güclü), layihə ilə r = 0.74 (güclü), davamiyyət ilə r = 0.65 (orta). Məsələn, layihə imtahan fərqlərinin təxminən 55%-i ilə üst-üstə düşür (r²). Korrelyasiya heatmap-i (Qrafik 4) göstərir ki, bütün cütlər müsbətdir; ən güclü əlaqə quiz–imtahan və layihə–imtahan cütlərindədir (r = 0.74), ən zəifi quiz və davamiyyət arasındadır (r = 0.62). Əlaqə olduğu üçün imtahanı bu ballardan təxminən proqnozlaşdırmaq mümkün ola bilər, amma 5-ci mərhələ (model) müəllimin icazəsi ilə edilmədiyi üçün proqnozun dəqiqliyi ölçülməyib.
+## Məhdudiyyətlər
+Davamiyyət: davamiyyət ilə quiz arasında r = 0.62, imtahan ilə r = 0.65. Bu, yalnız əlaqədir; davamiyyətin balı artırdığını, yoxsa yaxşı oxuyanların çox gəldiyini bu verilənlərlə ayırd etmək olmur, bunun üçün eksperiment lazımdır. Nümunə həcmi: cəmi 57 tələbə və 2 qrup var, nəticəni başqa qruplara ümumiləşdirmək olmaz; silinən 4 sətirdən 3-ü Qrup 102-dəndir. Keçid həddinə həssaslıq: hədd 49 olsa 9, 51 olsa 13 kəsilən olardı (indi 11); 4 tələbə düz 49–50 bal alıb.
+## Hazırlayanlar
+Ləman: idxal və yoxlama, README; Nuray: təmizləmə; Tuqay: təhlil; Amin: qrafiklər; Nərmin: hesabat və məhdudiyyətlər.
+## Etika qeydi
+Bu təhlil tələbələr haqqında qərar vermək üçün istifadə edilməməlidir, yalnız tədris məqsədi daşıyır. Verilənlər uydurmadır.

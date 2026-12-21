@@ -20,6 +20,20 @@ Rəqəmsal Texnologiyalar və Proqramlaşdırma, Payız 2026
 | `Qrup3_notebook.pdf` | Notebook-un PDF görünüşü (kod və nəticələr); ayrıca hazırlanıb |
 | `requirements.txt` | Lazımi kitabxanalar |
 
+## Hər üzvün kodu
+
+Notebook-dakı kod hissələrə bölünüb, hər üzv öz hissəsini ayrıca notebook kimi yükləyib. Hər notebook Colab-da təkbaşına işləyir:
+
+| Fayl | Hissə | Hazırlayan |
+|---|---|---|
+| `hisse1_Leman_idxal_yoxlama.ipynb` | 1. İdxal və yoxlama | Ləman |
+| `hisse2_Nuray_temizleme.ipynb` | 2. Təmizləmə | Nuray |
+| `hisse3_Tuqay_tehlil.ipynb` | 3. Təhlil | Tuqay |
+| `hisse4_Amin_qrafikler.ipynb` | 4. Qrafiklər | Amin |
+| `hisse6_Nermin_hesabat.ipynb` | 5–6. İmtahanla əlaqə, hesabat | Nərmin |
+
+Hər hissə notebook-unda əvvəlki hissələrin kodu "Hazırlıq" xanasında təkrarlanır, ona görə hər biri ayrıca işləyir. Bütöv layihə `Qrup3_layihe.ipynb`-dədir.
+
 ## İşlətmə qaydası
 
 **Google Colab:**
